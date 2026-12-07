@@ -295,6 +295,28 @@
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
 
+      <!-- ACTIVEGAME -->
+      <article class="card-solid rounded-xl border border-emerald-500/30 p-5 flex flex-col justify-between" aria-labelledby="activegame-title">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span data-i18n="active_badge" class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-emerald-950 border border-emerald-800 text-emerald-200 text-[11px] font-mono">Visión por ordenador · PWA</span>
+            <i data-lucide="gamepad-2" aria-hidden="true" class="w-5 h-5 text-emerald-300"></i>
+          </div>
+          <h3 id="activegame-title" class="text-base font-bold text-white mb-0.5">ActiveGame</h3>
+          <p data-i18n="active_subtitle" class="text-xs text-zinc-400 font-mono mb-2.5">Arcade que se juega con el cuerpo</p>
+          <p data-i18n="active_desc" class="text-zinc-400 text-xs leading-relaxed mb-4">Muévete de lado para controlar la pala de Pong. La cámara del móvil detecta tu postura y el vídeo se procesa en el dispositivo.</p>
+          <ul class="list-disc space-y-1 pl-4 text-xs text-zinc-300 mb-4">
+            <li data-i18n="active_b1">Modo TV: escanea un QR y usa el móvil como sensor</li>
+            <li data-i18n="active_b2">MediaPipe y Canvas 2D para convertir el movimiento en controles</li>
+            <li data-i18n="active_b3">Pong para dos con WebRTC y respaldo en Firebase</li>
+          </ul>
+        </div>
+        <div class="grid gap-2 pt-3 border-t border-zinc-800/80">
+          <a href="https://activegame.web.app/" target="_blank" rel="noopener noreferrer" class="w-full px-3 py-2 rounded-lg bg-emerald-300 hover:bg-emerald-200 text-zinc-950 text-xs font-mono font-semibold text-center" data-i18n="active_try">Probar ActiveGame</a>
+          <a href="https://github.com/P-tricio/ActiveGame" target="_blank" rel="noopener noreferrer" class="w-full px-3 py-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-zinc-200 border border-zinc-800 text-xs font-mono text-center" data-i18n="active_repo">Ver código de ActiveGame</a>
+        </div>
+      </article>
+
       <!-- PROYECTO 1: PACHANGAPP -->
       <div class="card-solid rounded-xl p-5 flex flex-col justify-between">
         <div>
@@ -302,16 +324,13 @@
             <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-zinc-900 border border-zinc-800 text-zinc-300 text-[11px] font-mono">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> <span data-i18n="proj1_badge">En Producción · 35+ Usuarios</span>
             </span>
-            <a href="https://github.com/P-tricio/Pachangapp" target="_blank" class="text-zinc-400 hover:text-white transition">
-              <i data-lucide="github" class="w-4 h-4"></i>
-            </a>
           </div>
 
           <h3 class="text-base font-bold text-white mb-0.5">Pachangapp</h3>
           <p data-i18n="proj1_subtitle" class="text-xs text-zinc-400 font-mono mb-2.5">PWA Comunitaria & Gestor de Ligas Deportivas</p>
           
           <p data-i18n="proj1_desc" class="text-zinc-400 text-xs leading-relaxed mb-4">
-            PWA en producción utilizada por más de 35 jugadores para organizar partidos, rankings competitivos en tiempo real y votaciones post-partido.
+            PWA creada para mi grupo de fútbol de los jueves: automatiza la creación de equipos y lleva el ranking y las estadísticas de los partidos.
           </p>
 
           <div class="space-y-1 text-xs text-zinc-300 mb-4">
@@ -328,10 +347,7 @@
             <span class="px-1.5 py-0.5 rounded bg-zinc-900 border border-zinc-800">Firebase</span>
             <span class="px-1.5 py-0.5 rounded bg-zinc-900 border border-zinc-800">PWA</span>
           </div>
-          <a href="https://github.com/P-tricio/Pachangapp" target="_blank" class="w-full py-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-zinc-200 border border-zinc-800 text-xs font-mono flex items-center justify-center gap-1.5 transition">
-            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-            <span data-i18n="proj_btn_repo">Repositorio GitHub</span>
-          </a>
+          <p data-i18n="project_case" class="rounded-lg border border-zinc-800 px-3 py-2 text-center text-xs text-zinc-400 font-mono">Caso práctico</p>
         </div>
       </div>
 
@@ -382,9 +398,6 @@
             <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-zinc-900 border border-zinc-800 text-zinc-300 text-[11px] font-mono">
               <span data-i18n="proj3_badge">IA Generativa & APIs</span>
             </span>
-            <a href="https://github.com/P-tricio/2befitHub" target="_blank" class="text-zinc-400 hover:text-white transition">
-              <i data-lucide="github" class="w-4 h-4"></i>
-            </a>
           </div>
 
           <h3 class="text-base font-bold text-white mb-0.5">2befit Hub</h3>
@@ -408,10 +421,7 @@
             <span class="px-1.5 py-0.5 rounded bg-zinc-900 border border-zinc-800">Firebase</span>
             <span class="px-1.5 py-0.5 rounded bg-zinc-900 border border-zinc-800">Recharts</span>
           </div>
-          <a href="https://github.com/P-tricio/2befitHub" target="_blank" class="w-full py-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-zinc-200 border border-zinc-800 text-xs font-mono flex items-center justify-center gap-1.5 transition">
-            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-            <span data-i18n="proj_btn_repo">Repositorio GitHub</span>
-          </a>
+          <p data-i18n="project_case" class="rounded-lg border border-zinc-800 px-3 py-2 text-center text-xs text-zinc-400 font-mono">Caso práctico</p>
         </div>
       </div>
 
@@ -422,9 +432,6 @@
             <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-zinc-900 border border-zinc-800 text-zinc-300 text-[11px] font-mono">
               <span data-i18n="proj4_badge">Agente Autónomo</span>
             </span>
-            <a href="https://github.com/P-tricio/whatsapp-agent" target="_blank" class="text-zinc-400 hover:text-white transition">
-              <i data-lucide="github" class="w-4 h-4"></i>
-            </a>
           </div>
 
           <h3 class="text-base font-bold text-white mb-0.5">WhatsApp AI Agent</h3>
@@ -448,10 +455,7 @@
             <span class="px-1.5 py-0.5 rounded bg-zinc-900 border border-zinc-800">Supabase</span>
             <span class="px-1.5 py-0.5 rounded bg-zinc-900 border border-zinc-800">Google APIs</span>
           </div>
-          <a href="https://github.com/P-tricio/whatsapp-agent" target="_blank" class="w-full py-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-zinc-200 border border-zinc-800 text-xs font-mono flex items-center justify-center gap-1.5 transition">
-            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-            <span data-i18n="proj_btn_repo">Repositorio GitHub</span>
-          </a>
+          <p data-i18n="project_case" class="rounded-lg border border-zinc-800 px-3 py-2 text-center text-xs text-zinc-400 font-mono">Caso práctico</p>
         </div>
       </div>
 
@@ -796,11 +800,20 @@
         projects_title: "Proyectos funcionales con código abierto",
         projects_all_gh: "Ver todos en GitHub",
         proj_btn_repo: "Repositorio GitHub",
+        active_badge: "Visión por ordenador · PWA",
+        active_subtitle: "Arcade que se juega con el cuerpo",
+        active_desc: "Muévete de lado para controlar la pala de Pong. La cámara del móvil detecta tu postura y el vídeo se procesa en el dispositivo.",
+        active_b1: "Modo TV: escanea un QR y usa el móvil como sensor",
+        active_b2: "MediaPipe y Canvas 2D para convertir el movimiento en controles",
+        active_b3: "Pong para dos con WebRTC y respaldo en Firebase",
+        active_try: "Probar ActiveGame",
+        active_repo: "Ver código de ActiveGame",
+        project_case: "Caso práctico",
         proj_btn_profile: "Perfil GitHub",
 
         proj1_badge: "En Producción · 35+ Usuarios",
         proj1_subtitle: "PWA Comunitaria & Gestor de Ligas Deportivas",
-        proj1_desc: "PWA en producción utilizada por más de 35 jugadores para organizar partidos, rankings competitivos en tiempo real y votaciones post-partido.",
+        proj1_desc: "PWA creada para mi grupo de fútbol de los jueves: automatiza la creación de equipos y lleva el ranking y las estadísticas de los partidos.",
         proj1_b1: "Firebase Firestore + Auth en tiempo real",
         proj1_b2: "Panel de administración con roles RBAC",
         proj1_b3: "Animaciones con Framer Motion",
@@ -936,11 +949,20 @@
         projects_title: "Functional open-source projects & production apps",
         projects_all_gh: "View all on GitHub",
         proj_btn_repo: "GitHub Repository",
+        active_badge: "Computer vision · PWA",
+        active_subtitle: "A motion-controlled arcade",
+        active_desc: "Step sideways to move the Pong paddle. Your phone camera tracks your pose and the video is processed on-device.",
+        active_b1: "TV mode: scan a QR code to use your phone as the sensor",
+        active_b2: "MediaPipe and Canvas 2D turn movement into game controls",
+        active_b3: "Two-player Pong with WebRTC and a Firebase fallback",
+        active_try: "Try ActiveGame",
+        active_repo: "View ActiveGame source",
+        project_case: "Case study",
         proj_btn_profile: "GitHub Profile",
 
         proj1_badge: "In Production · 35+ Users",
         proj1_subtitle: "Sports Community & League Manager PWA",
-        proj1_desc: "Live PWA actively used by 35+ players to organize games, compute real-time dynamic rankings, and manage post-match MVP votes.",
+        proj1_desc: "A PWA I built for my Thursday football group. It automatically makes teams and tracks rankings and match stats.",
         proj1_b1: "Reactive real-time persistence with Firestore + Auth",
         proj1_b2: "RBAC administration panel for match management",
         proj1_b3: "Fluid UI micro-interactions with Framer Motion",
